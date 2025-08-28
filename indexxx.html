@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .font-montserrat {
+    font-family: 'Montserrat', sans-serif;
+  }
+  video {
+    object-fit: cover;
+  }
+   .font-dela {
+    font-family: 'Dela Gothic One', sans-serif;
+  }
+  /* Keep defaults for mobile */
+.swiper {
+  --swiper-navigation-size: 28px;
+  --swiper-navigation-color: #fff;
+  --swiper-pagination-color: #fff;
+  --swiper-navigation-sides-offset: 12px; /* mobile spacing stays perfect */
+}
+
+/* Desktop and large tablets: bring arrows closer to the video frame */
+@media (min-width: 768px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 55%; /* default is 50%. Increase to move them down */
+    transform: translateY(-50%);
+  }
+
+  .swiper {
+    --swiper-navigation-sides-offset: 200px; /* adjust this value to move arrows inward or outward */
+  }
+}
+/* Mobile only: adjust arrow vertical position */
+@media (max-width: 767px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 60%; /* default is 50% */
+    transform: translateY(-50%); /* keep them centered around that new top */
+  }
+}
+
+/* Make sure arrows sit above overlays */
+.swiper-button-prev,
+.swiper-button-next {
+  z-index: 30;
+}
+
+
+  </style>
+</head>
+<body class="bg-gray-50 text-white">
+  <!-- Offline Overlay -->
+ <!-- Offline Overlay -->
+
+
+  <!-- Header -->
+  <header class="w-full fixed top-0 left-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-end items-center">
+      
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-8 text-lg font-medium">
+        <a href="index.html" class="hover:text-blue-400 transition">Home</a>
+        <a href="gigs.html" class="hover:text-blue-400 transition">Gigs</a>
+        <a href="contact.html" class="hover:text-blue-400 transition">Contact</a>
+        <a href="dj.html" class="hover:text-blue-400 transition">Music</a>
+      </nav>
+
+      <!-- Mobile Hamburger -->
+      <div class="md:hidden">
+        <button id="menu-btn" class="text-white focus:outline-none">
+          <!-- Hamburger Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+              d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden absolute top-16 right-6 bg-black/70 rounded-lg shadow-lg p-4 space-y-4">
+      <a href="index.html" class="block text-white hover:text-blue-400 transition">Home</a>
+      <a href="gigs.html" class="block text-white hover:text-blue-400 transition">Gigs</a>
+      <a href="contact.html" class="block text-white hover:text-blue-400 transition">Contact</a>
+      <a href="dj.html" class="block text-white hover:text-blue-400 transition">Music</a>
+    </div>
+  </header>
+
+  <!-- Hero Section with Responsive Video Background -->
+  <section class="relative h-screen flex items-center justify-center text-white">
+    
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full -z-10">
+      <source src="assets/hero-bg-laptop-1.mp4" media="(min-width: 768px)" type="video/mp4">
+      <source src="assets/hero-bg-1.mp4" media="(max-width: 767px)" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Dark Overlay -->
+    <div class="absolute inset-0 bg-black/40 -z-10"></div>
+
+    <!-- Content -->
+
+
+
+
+  </section>
+  <section class="relative flex flex-col md:flex-row items-center justify-center text-white min-h-screen">
+  <!-- Background video -->
+
+   <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full -z-10">
+      <source src="assets/biograph-laptop.mp4" media="(min-width: 768px)" type="video/mp4">
+      <source src="assets/biograph.mp4" media="(max-width: 767px)" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/40 -z-10"></div>
+
+  <!-- Content Container -->
+  <div class="relative z-10 max-w-7xl mx-auto px-6 py-20 flex flex-col md:flex-row gap-12 justify-center w-full font-montserrat">
+
+    
+
+
+</div>
+</section>
+
+<section class="relative w-full h-screen">
+  <!-- Swiper Container -->
+  <div class="swiper w-full h-full">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1 -->
+     <!-- Slide 1 -->
+<div class="swiper-slide relative flex flex-col items-center justify-center text-white">
+  <!-- Background video -->
+  <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full -z-10 object-cover">
+    <source src="assets/live-laptop.mp4" media="(min-width: 768px)" type="video/mp4">
+    <source src="assets/livee.mp4" media="(max-width: 767px)" type="video/mp4">
+  </video>
+  <div class="absolute inset-0 bg-black/40 -z-10"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 flex flex-col items-center space-y-6">
+    <!-- LIVE heading now inside -->
+   <h2 class="block md:hidden text-3xl font-dela uppercase text-red-500 tracking-wide">
+  LIVE
+</h2>
+
+
+    <div class="text-xl md:text-2xl font-dela">29 August 2024</div>
+    <div class="text-3xl md:text-5xl italic font-montserrat">EYES OF BRYCE</div>
+
+    <!-- Center Video -->
+    <!-- Center Video -->
+<div class="relative w-full max-w-2xl md:max-h-[400px] overflow-hidden border-2" style="border-color:#afd800;">
+  <video class="w-full h-full object-cover shadow-lg" playsinline controls>
+    <!-- Laptop / Desktop -->
+    <source src="assets/live-1.mp4" media="(min-width: 768px)" type="video/mp4">
+    <!-- Mobile -->
+    <source src="assets/live-mobile.mp4" media="(max-width: 767px)" type="video/mp4">
+  </video>
+</div>
+
+
+    <div class="text-xl md:text-2xl font-dela">ZONE 6 VENUE</div>
+  </div>
+</div>
+
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide relative flex flex-col items-center justify-center text-white">
+        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full -z-10 object-cover">
+          <source src="assets/livee-laptop.mp4" media="(min-width: 768px)" type="video/mp4">
+          <source src="assets/livee.mp4" media="(max-width: 767px)" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 bg-black/40 -z-10"></div>
+
+        <div class="relative z-10 flex flex-col items-center space-y-6">
+          <div class="text-xl md:text-2xl font-dela">05 Sept 2024</div>
+          <div class="text-3xl md:text-5xl italic font-montserrat">SUNSET VIBES</div>
+
+          <div class="relative w-full max-w-2xl md:max-h-[400px] overflow-hidden border-2" style="border-color:#afd800;">
+            <video class="w-full h-full object-cover shadow-lg" playsinline controls>
+              <source src="assets/live-laptop-video.mp4" type="video/mp4">
+            </video>
+          </div>
+
+          <div class="text-xl md:text-2xl font-dela">CAPE TOWN STAGE</div>
+        </div>
+      </div>
+
+      <!-- Add more slides here -->
+    </div>
+
+    <!-- Navigation Arrows (desktop) -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    <!-- Pagination (dots for mobile swipe) -->
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper('.swiper', {
+    loop: true,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    // Enable swipe on mobile
+    grabCursor: true,
+  });
+</script>
+
+
+<script> const video = document.getElementById('centerVideo'); const overlay = document.getElementById('playOverlay'); // Click to play/pause overlay.addEventListener('click', () => { video.play(); overlay.style.display = 'none'; }); video.addEventListener('pause', () => { overlay.style.display = 'flex'; }); video.addEventListener('ended', () => { overlay.style.display = 'flex'; }); </script>
+
+  <!-- Script for Mobile Menu Toggle -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
